@@ -147,7 +147,7 @@ ollama list | find "qwen2.5" >nul 2>&1
 if errorlevel 1 (
     echo Pulling qwen2.5:7b-instruct-q4_K_M... This may take 5-15 minutes.
     echo Progress will be shown below:
-    ollama pull qwen2.5:7b-instruct-q4_K_M
+    ollama pull "qwen2.5:7b-instruct-q4_K_M"
     if errorlevel 1 (
         echo WARNING: Failed to pull qwen2.5:7b-instruct-q4_K_M. Edit planning will not work.
         echo You can manually pull it later with: ollama pull qwen2.5:7b-instruct-q4_K_M
