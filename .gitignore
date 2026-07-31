@@ -1,1 +1,1 @@
-Nothing needs to be added to the .gitignore file based on the provided file changes. The modification of 'resolve-ai-editor/start_editor.bat' does not require any new ignore rules, as it appears to be a source/configuration file rather than a build artifact, dependency, or temporary file.
+Nothing should be ignored since the changes only include Python source files (.py) which are legitimate source code files and not build artifacts, dependencies, or temporary files.
