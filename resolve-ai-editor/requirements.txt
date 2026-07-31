@@ -1,0 +1,8 @@
+faster-whisper>=1.2.0
+tflite-runtime
+openai
+PySide6
+librosa
+soundfile
+numpy
+requests
